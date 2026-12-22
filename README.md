@@ -25,6 +25,7 @@ A responsive personal portfolio website built using **HTML**, **CSS**, and **Jav
 
 ## How to Run Locally
 
-1. Clone the repository:
+Clone the repository:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/AMIT-0614/Portfolio-Website.git
+   ```
