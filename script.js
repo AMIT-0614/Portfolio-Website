@@ -1,73 +1,93 @@
-$(document).ready(function(){
-    $(window).scroll(function(){
-        // sticky navbar on scroll script
-        if(this.scrollY > 20){
-            $('.navbar').addClass("sticky");
-        }else{
-            $('.navbar').removeClass("sticky");
+document.addEventListener("DOMContentLoaded", () => {
+    const navbar = document.querySelector(".navbar");
+    const scrollUpBtn = document.querySelector(".scroll-up-btn");
+    const menuToggle = document.querySelector(".menu-btn-toggle");
+    const menu = document.querySelector(".navbar .menu");
+    const menuIcon = document.querySelector(".menu-btn-toggle i");
+
+    // Sticky navbar & scroll-up button visibility
+    window.addEventListener("scroll", () => {
+        if (window.scrollY > 20) {
+            navbar.classList.add("sticky");
+        } else {
+            navbar.classList.remove("sticky");
         }
-        
-        // scroll-up button show/hide script
-        if(this.scrollY > 500){
-            $('.scroll-up-btn').addClass("show");
-        }else{
-            $('.scroll-up-btn').removeClass("show");
+
+        if (window.scrollY > 500) {
+            scrollUpBtn.classList.add("show");
+        } else {
+            scrollUpBtn.classList.remove("show");
         }
     });
 
-    // slide-up script
-    $('.scroll-up-btn').click(function(){
-        $('html').animate({scrollTop: 0});
-        // removing smooth scroll on slide-up button click
-        $('html').css("scrollBehavior", "auto");
+    // Scroll to top action
+    scrollUpBtn.addEventListener("click", () => {
+        window.scrollTo({ top: 0, behavior: "smooth" });
     });
 
-    $('.navbar .menu li a').click(function(){
-        // applying again smooth scroll on menu items click
-        $('html').css("scrollBehavior", "smooth");
+    // Mobile navigation toggle
+    menuToggle.addEventListener("click", () => {
+        menu.classList.toggle("active");
+        menuIcon.classList.toggle("fa-bars");
+        menuIcon.classList.toggle("fa-times");
     });
 
-    // toggle menu/navbar script
-    $('.menu-btn').click(function(){
-        $('.navbar .menu').toggleClass("active");
-        $('.menu-btn i').toggleClass("active");
+    document.querySelectorAll(".navbar .menu li a").forEach((link) => {
+        link.addEventListener("click", () => {
+            menu.classList.remove("active");
+            menuIcon.classList.add("fa-bars");
+            menuIcon.classList.remove("fa-times");
+        });
     });
 
-    // typing text animation script
-    var typed = new Typed(".typing", {
-        strings: ["YouTuber", "Developer", "Blogger", "Designer", "Freelancer"],
-        typeSpeed: 100,
-        backSpeed: 60,
-        loop: true
-    });
+    // Lightweight Typing Effect
+    const roles = ["Java Developer", "Web Developer", "Backend Engineer", "Problem Solver"];
 
-    var typed = new Typed(".typing-2", {
-        strings: ["YouTuber", "Developer", "Blogger", "Designer", "Freelancer"],
-        typeSpeed: 100,
-        backSpeed: 60,
-        loop: true
-    });
+    function startTyping(selector) {
+        const element = document.querySelector(selector);
+        if (!element) return;
 
-    // owl carousel script
-    $('.carousel').owlCarousel({
-        margin: 20,
-        loop: true,
-        autoplay: true,
-        autoplayTimeOut: 2000,
-        autoplayHoverPause: true,
-        responsive: {
-            0:{
-                items: 1,
-                nav: false
-            },
-            600:{
-                items: 2,
-                nav: false
-            },
-            1000:{
-                items: 3,
-                nav: false
+        let roleIndex = 0;
+        let charIndex = 0;
+        let isDeleting = false;
+
+        function typeLoop() {
+            const currentRole = roles[roleIndex];
+            element.textContent = currentRole.substring(0, charIndex);
+
+            let speed = isDeleting ? 55 : 100;
+
+            if (!isDeleting && charIndex === currentRole.length) {
+                speed = 1600;
+                isDeleting = true;
+            } else if (isDeleting && charIndex === 0) {
+                isDeleting = false;
+                roleIndex = (roleIndex + 1) % roles.length;
+                speed = 400;
             }
+
+            charIndex += isDeleting ? -1 : 1;
+            setTimeout(typeLoop, speed);
         }
-    });
+
+        typeLoop();
+    }
+
+    startTyping(".typing");
+    startTyping(".typing-2");
+
+    // Contact form mailto handler (works out-of-the-box on GitHub Pages)
+    const contactForm = document.getElementById("contact-form");
+    if (contactForm) {
+        contactForm.addEventListener("submit", (e) => {
+            e.preventDefault();
+            const name = document.getElementById("sender-name").value.trim();
+            const email = document.getElementById("sender-email").value.trim();
+            const subject = document.getElementById("sender-subject").value.trim();
+            const message = document.getElementById("sender-message").value.trim();
+
+            const mailtoBody = `Name: ${name}%0D%0AEmail: ${email}%0D%0A%0D%0A${encodeURIComponent(message)}`;
+            window.location.href = `mailto:ak1240758@gmail.com{encodeURIComponent(subject)}&body=${mailtoBody}`;
+        });
+    }
 });
