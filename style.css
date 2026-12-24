@@ -503,23 +503,23 @@ section .title::after {
 .btn-live {
     background: #dc143c;
     color: #fff;
-    border: 1px solid #dc143c;
+    border: 1px solid #2563eb;
 }
 
 .btn-live:hover {
-    background: #b01030;
-    border-color: #b01030;
+    background: #172554;
+    border-color: #3b82f6;
 }
 
 .btn-code {
-    background: transparent;
+    background: #1e3a8a;
     color: #fff;
-    border: 1px solid #555;
+    border: 1px solid #dc143c;
 }
 
 .btn-code:hover {
-    border-color: #dc143c;
-    color: #ff6b81;
+    border-color: #b01030;
+    color: #b01030;
 }
 
 
