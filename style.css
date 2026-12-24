@@ -512,14 +512,14 @@ section .title::after {
 }
 
 .btn-code {
-    background: #1e3a8a;
+    background: #dc143c;
     color: #fff;
-    border: 1px solid #dc143c;
+    border: 1px solid #2563eb;
 }
 
 .btn-code:hover {
-    border-color: #b01030;
-    color: #b01030;
+    background: #172554;
+    border-color: #3b82f6;
 }
 
 
