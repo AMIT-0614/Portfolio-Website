@@ -483,16 +483,17 @@ section .title::after {
 
 .project-buttons {
     display: flex;
-    gap: 12px;
+    flex-direction: column;
+    gap: 10px;
     margin-top: 20px;
-    flex-wrap: wrap;
 }
 
 .project-buttons a {
     display: inline-flex;
     align-items: center;
+    justify-content: center;
     gap: 8px;
-    padding: 9px 16px;
+    padding: 10px 16px;
     border-radius: 6px;
     font-size: 14px;
     font-weight: 500;
