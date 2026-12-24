@@ -501,24 +501,24 @@ section .title::after {
 }
 
 .btn-live {
-    background: #dc143c;
+    background: #172554;
     color: #fff;
-    border: 1px solid #2563eb;
+    border: 1px solid #dc143c;
 }
 
 .btn-live:hover {
-    background: #172554;
+    background: #dc143c;
     border-color: #3b82f6;
 }
 
 .btn-code {
-    background: #dc143c;
+    background: #172554;
     color: #fff;
-    border: 1px solid #2563eb;
+    border: 1px solid #dc143c;
 }
 
 .btn-code:hover {
-    background: #172554;
+    background: #dc143c;
     border-color: #3b82f6;
 }
 
