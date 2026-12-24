@@ -481,6 +481,47 @@ section .title::after {
     font-weight: 500;
 }
 
+.project-buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.project-buttons a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 16px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.btn-live {
+    background: #dc143c;
+    color: #fff;
+    border: 1px solid #dc143c;
+}
+
+.btn-live:hover {
+    background: #b01030;
+    border-color: #b01030;
+}
+
+.btn-code {
+    background: transparent;
+    color: #fff;
+    border: 1px solid #555;
+}
+
+.btn-code:hover {
+    border-color: #dc143c;
+    color: #ff6b81;
+}
+
+
 /* Contact Section */
 .contact .contact-content {
     display: flex;
