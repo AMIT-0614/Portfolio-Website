@@ -209,6 +209,24 @@ body {
     color: #1a1a1a;
 }
 
+.btn-linkedin {
+    display: inline-block;
+    font-size: 17px;
+    font-weight: 500;
+    padding: 12px 28px;
+    border-radius: 6px;
+    background: #0a66c2;
+    color: #fff;
+    border: 2px solid #0a66c2;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.btn-linkedin:hover {
+    background: transparent;
+    color: #0a66c2;
+}
+
 /* Shared Section Styling */
 section {
     padding: 90px 0;
