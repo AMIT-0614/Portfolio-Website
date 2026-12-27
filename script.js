@@ -41,7 +41,7 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 
     // Lightweight Typing Effect
-    const roles = ["Java Developer", "Web Developer", "Backend Engineer", "Problem Solver"];
+    const roles = ["Java Developer","AI Engineer", "Web Developer", "Backend Engineer", "Problem Solver"];
 
     function startTyping(selector) {
         const element = document.querySelector(selector);
