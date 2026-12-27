@@ -87,7 +87,7 @@ document.addEventListener("DOMContentLoaded", () => {
             const message = document.getElementById("sender-message").value.trim();
 
             const mailtoBody = `Name: ${name}%0D%0AEmail: ${email}%0D%0A%0D%0A${encodeURIComponent(message)}`;
-            window.location.href = `mailto:ak1240758@gmail.com{encodeURIComponent(subject)}&body=${mailtoBody}`;
+            window.location.href = `mailto:amitkumar.it271@gmail.com{encodeURIComponent(subject)}&body=${mailtoBody}`;
         });
     }
 });
