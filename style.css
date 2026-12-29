@@ -320,7 +320,7 @@ section .title::after {
 .services,
 .projects {
     color: #fff;
-    background: rgba(10, 14, 23, 0.55);
+    background: transparent;
 }
 
 .services .title::before,
