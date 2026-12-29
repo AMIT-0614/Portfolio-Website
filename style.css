@@ -11,8 +11,10 @@ html {
 
 body {
     font-family: 'Poppins', sans-serif;
-    color: #111;
-    background-color: #fff;
+    color: #fff;
+    background: linear-gradient(rgba(10, 14, 23, 0.72), rgba(10, 14, 23, 0.82)),
+                url("images/background.jpg") no-repeat center center fixed;
+    background-color: cover;
     line-height: 1.6;
 }
 
@@ -122,9 +124,7 @@ body {
 /* Hero Section with Dark Contrast Overlay */
 .home {
     display: flex;
-    /*background: linear-gradient(rgba(10, 14, 23, 0.72), rgba(10, 14, 23, 0.82)),
-                url("images/background.jpg") no-repeat center center/cover;*/
-    background-color: #0b0f19;
+    background: transparent;
     min-height: 100vh;
     color: #fff;
     font-family: 'Ubuntu', sans-serif;
@@ -207,7 +207,8 @@ body {
 
 .btn-dark:hover {
     background: transparent;
-    color: #1a1a1a;
+    color: #fff;
+    border-color: #fff
 }
 
 .btn-linkedin {
@@ -250,7 +251,7 @@ section .title::before {
     left: 50%;
     width: 160px;
     height: 3px;
-    background: #111;
+    background: #fff;
     transform: translateX(-50%);
 }
 
@@ -304,7 +305,7 @@ section .title::after {
 }
 
 .about .about-content .right p {
-    color: #444;
+    color: #e2e8f0;
     margin-bottom: 14px;
 }
 
@@ -319,7 +320,7 @@ section .title::after {
 .services,
 .projects {
     color: #fff;
-    background: #111;
+    background: rgba(10, 14, 23, 0.55);
 }
 
 .services .title::before,
@@ -392,7 +393,7 @@ section .title::after {
 }
 
 .skills .skills-content .left p {
-    color: #444;
+    color: #e2e8f0;
     margin-bottom: 22px;
 }
 
@@ -407,7 +408,7 @@ section .title::after {
     font-size: 18px;
     font-weight: 600;
     margin-bottom: 12px;
-    color: #111;
+    color: #fff;
 }
 
 .skill-tags {
@@ -560,7 +561,7 @@ section .title::after {
 }
 
 .contact .contact-content .left p {
-    color: #444;
+    color: #e2e8f0;
     margin-bottom: 20px;
 }
 
@@ -586,7 +587,7 @@ section .title::after {
 
 .contact .contact-content .info .sub-title,
 .contact .contact-content .info .sub-title a {
-    color: #444;
+    color: #e2e8f0;
 }
 
 .contact .right form .fields {
