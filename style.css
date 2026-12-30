@@ -568,7 +568,7 @@ section .title::after {
     margin-bottom: 12px;
 }
 
-.contact .contact-content .left p {
+.contact .contact-content p {
     color: #e2e8f0;
     margin-bottom: 20px;
 }
@@ -596,50 +596,6 @@ section .title::after {
 .contact .contact-content .info .sub-title,
 .contact .contact-content .info .sub-title a {
     color: #e2e8f0;
-}
-
-.contact .right form .fields {
-    display: flex;
-    gap: 14px;
-}
-
-.contact .right form .field {
-    width: 100%;
-    margin-bottom: 15px;
-}
-
-.contact .right form .field input,
-.contact .right form .textarea textarea {
-    width: 100%;
-    border: 1px solid #d1d5db;
-    border-radius: 6px;
-    outline: none;
-    padding: 12px 15px;
-    font-size: 15px;
-    font-family: 'Poppins', sans-serif;
-    transition: border-color 0.3s ease;
-}
-
-.contact .right form .field input:focus,
-.contact .right form .textarea textarea:focus {
-    border-color: #dc143c;
-}
-
-.contact .right form .button-area button {
-    background: #dc143c;
-    color: #fff;
-    border: 2px solid #dc143c;
-    padding: 12px 28px;
-    font-size: 17px;
-    font-weight: 500;
-    border-radius: 6px;
-    cursor: pointer;
-    transition: all 0.3s ease;
-}
-
-.contact .right form .button-area button:hover {
-    background: transparent;
-    color: #dc143c;
 }
 
 /* Footer */
@@ -703,10 +659,5 @@ footer span a:hover {
 
     .home .home-content .text-3 {
         font-size: 26px;
-    }
-
-    .contact .right form .fields {
-        flex-direction: column;
-        gap: 0;
     }
 }
