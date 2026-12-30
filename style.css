@@ -546,8 +546,16 @@ section .title::after {
 /* Contact Section */
 .contact .contact-content {
     display: flex;
-    flex-wrap: wrap;
-    gap: 40px;
+    justify-content: center;
+}
+
+.contact-card {
+    max-width: 600px;
+    width: 100%;
+    background: rgba(30, 30, 30, 0.85);
+    border: 1px solid #2c2c2c;
+    border-radius: 10px;
+    padding: 36px;
 }
 
 .contact .contact-content .column {
